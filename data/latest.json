@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T06:27:03.475Z",
-  "totalItems": 76,
+  "generatedAt": "2026-11-29T20:09:38.099Z",
+  "totalItems": 75,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-11-29T06:26:03.976Z"
+      "scrapedAt": "2026-11-29T20:08:38.604Z"
     },
     {
       "shop": "Bikester",
@@ -403,10 +403,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Aim Pro FE (2027)  | 27,5/29 inch MTB hardtail",
+          "name": "Attain C:62 SLX (2027) | Racefiets",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-pro-fe-aloegreen-n-green",
-          "price": 699,
+          "url": "https://www.bikester.be/products/cube-attain-c62-slx-metallicwhite-n-black",
+          "price": 2499,
           "currency": "EUR"
         },
         {
@@ -527,16 +527,9 @@
           "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
           "price": 149.99,
           "currency": "EUR"
-        },
-        {
-          "name": "Aura 40 USB voorlicht",
-          "brand": "SIGMA",
-          "url": "https://www.bikester.be/products/sigma-aura-40-usb-frontlicht",
-          "price": 32.99,
-          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-11-29T06:26:03.551Z"
+      "scrapedAt": "2026-11-29T20:08:37.198Z"
     },
     {
       "shop": "Bike24",
@@ -544,7 +537,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-11-29T06:25:59.832Z"
+      "scrapedAt": "2026-11-29T20:08:34.769Z"
     },
     {
       "shop": "Decathlon",
@@ -552,7 +545,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-11-29T06:27:03.468Z"
+      "scrapedAt": "2026-11-29T20:09:38.091Z"
     }
   ]
 }
