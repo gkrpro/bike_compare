@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T19:44:22.150Z",
-  "totalItems": 75,
+  "generatedAt": "2026-11-29T06:27:03.475Z",
+  "totalItems": 76,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-11-28T19:43:22.153Z"
+      "scrapedAt": "2026-11-29T06:26:03.976Z"
     },
     {
       "shop": "Bikester",
@@ -347,31 +347,17 @@
           "currency": "EUR"
         },
         {
+          "name": "Voorvorkspatbord VANE voor 29\" black´n´blue",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-steckschutzblech-vane-vorne-29-black-n-blue",
+          "price": 8.99,
+          "currency": "EUR"
+        },
+        {
           "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
           "price": 2999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Reaction Hybrid Pro 800 FE Diamant (2027)  | 27,5/29 inch E-MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-reaction-hybrid-pro-800-fe-diamant-silverdust-n-prism",
-          "price": 3399,
-          "currency": "EUR"
-        },
-        {
-          "name": "Stereo Hybrid ONE77 HPC AT 800 (2027) | 27,5 / 29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one77-hpc-at-800-carbon-n-white",
-          "price": 7199,
-          "currency": "EUR"
-        },
-        {
-          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
-          "price": 4999,
           "currency": "EUR"
         },
         {
@@ -382,10 +368,24 @@
           "currency": "EUR"
         },
         {
+          "name": "Stereo Hybrid ONE77 HPC AT 800 (2027) | 27,5 / 29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one77-hpc-at-800-carbon-n-white",
+          "price": 7199,
+          "currency": "EUR"
+        },
+        {
           "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
           "price": 4399,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
           "currency": "EUR"
         },
         {
@@ -396,10 +396,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Reaction Hybrid ONE 720 FE Diamant (2027)  | 27,5/29 inch E-MTB Hardtail",
+          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-reaction-hybrid-one-720-fe-diamant-oolonggrey-n-reflex",
-          "price": 2999,
+          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
+          "price": 499,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim Pro FE (2027)  | 27,5/29 inch MTB hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-pro-fe-aloegreen-n-green",
+          "price": 699,
           "currency": "EUR"
         },
         {
@@ -445,17 +452,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 2 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
-          "price": 1199,
-          "currency": "EUR"
-        },
-        {
           "name": "Gravix Pro 1 (2027) | Gravelbike",
           "brand": "Serious",
           "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-grey-yell-green",
           "price": 1099,
+          "currency": "EUR"
+        },
+        {
+          "name": "Gravix Pro 2 (2027) | Gravelbike",
+          "brand": "Serious",
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
+          "price": 1199,
           "currency": "EUR"
         },
         {
@@ -473,17 +480,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo 6000K/90 vouwslot + houder SH",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-6000k-90-sh-faltschloss-schwarz",
-          "price": 85.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Fietsenstandaard Cubestand CMPT",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
           "price": 22.95,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bordo 6000K/90 vouwslot + houder SH",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-6000k-90-sh-faltschloss-schwarz",
+          "price": 85.99,
           "currency": "EUR"
         },
         {
@@ -529,7 +536,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-11-28T19:43:21.420Z"
+      "scrapedAt": "2026-11-29T06:26:03.551Z"
     },
     {
       "shop": "Bike24",
@@ -537,7 +544,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-11-28T19:43:18.526Z"
+      "scrapedAt": "2026-11-29T06:25:59.832Z"
     },
     {
       "shop": "Decathlon",
@@ -545,7 +552,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-11-28T19:44:22.143Z"
+      "scrapedAt": "2026-11-29T06:27:03.468Z"
     }
   ]
 }
