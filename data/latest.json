@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T20:09:38.099Z",
-  "totalItems": 75,
+  "generatedAt": "2026-11-30T07:07:41.615Z",
+  "totalItems": 76,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-11-29T20:08:38.604Z"
+      "scrapedAt": "2026-11-30T07:06:42.100Z"
     },
     {
       "shop": "Bikester",
@@ -333,17 +333,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Bidonhouder HPP mat groen´n´glossy zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-flaschenhalter-hpp-matt-green-n-glossy-black-2023",
-          "price": 5.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Fietscomputer CMPT",
           "brand": "RFR",
           "url": "https://www.bikester.be/products/rfr-fahrradcomputer-cmpt-blue-2023",
           "price": 6.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bidonhouder HPP mat groen´n´glossy zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-flaschenhalter-hpp-matt-green-n-glossy-black-2023",
+          "price": 5.99,
           "currency": "EUR"
         },
         {
@@ -403,10 +403,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Attain C:62 SLX (2027) | Racefiets",
+          "name": "Aim Pro (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-attain-c62-slx-metallicwhite-n-black",
-          "price": 2499,
+          "url": "https://www.bikester.be/products/cube-aim-pro-grey-n-black",
+          "price": 599,
           "currency": "EUR"
         },
         {
@@ -452,17 +452,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 1 (2027) | Gravelbike",
+          "name": "Gravix Pro 2 (2027) | Gravelbike",
           "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-grey-yell-green",
-          "price": 1099,
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
+          "price": 1199,
           "currency": "EUR"
         },
         {
           "name": "Gravix Pro 2 (2027) | Gravelbike",
           "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
-          "price": 1199,
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-dark-grey-blue",
+          "price": 1249,
           "currency": "EUR"
         },
         {
@@ -480,10 +480,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard Cubestand CMPT",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
-          "price": 22.95,
+          "name": "Fietsenstandaard FM",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
+          "price": 25.99,
           "currency": "EUR"
         },
         {
@@ -494,17 +494,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard FM",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
-          "price": 25.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Verlichtingsset PRO 100",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
           "price": 56.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Fietsenstandaard Cubestand CMPT",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
+          "price": 22.95,
           "currency": "EUR"
         },
         {
@@ -522,6 +522,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Bagagedragermand 20 RILink",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-20-rilink",
+          "price": 27.99,
+          "currency": "EUR"
+        },
+        {
           "name": "Bordo Granit 6500K/120 SH vouwslot",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
@@ -529,7 +536,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-11-29T20:08:37.198Z"
+      "scrapedAt": "2026-11-30T07:06:41.213Z"
     },
     {
       "shop": "Bike24",
@@ -537,7 +544,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-11-29T20:08:34.769Z"
+      "scrapedAt": "2026-11-30T07:06:38.029Z"
     },
     {
       "shop": "Decathlon",
@@ -545,7 +552,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-11-29T20:09:38.091Z"
+      "scrapedAt": "2026-11-30T07:07:41.603Z"
     }
   ]
 }
