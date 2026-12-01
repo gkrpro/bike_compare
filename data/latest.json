@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T17:44:59.379Z",
-  "totalItems": 76,
+  "generatedAt": "2026-12-01T01:28:52.091Z",
+  "totalItems": 75,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-11-30T17:44:00.063Z"
+      "scrapedAt": "2026-12-01T01:27:52.112Z"
     },
     {
       "shop": "Bikester",
@@ -232,13 +232,6 @@
           "brand": "KTM",
           "url": "https://www.bikester.be/products/ktm-macina-sport-710-diamant-green-purple-flip-matt-silver-blue",
           "price": 2999,
-          "currency": "EUR"
-        },
-        {
-          "name": "MACINA STYLE 730 Trapeze 750 | Trekking E-Bike",
-          "brand": "KTM",
-          "url": "https://www.bikester.be/products/ktm-macina-style-730-trapez-750-black-matt-grey-orange",
-          "price": 2509,
           "currency": "EUR"
         },
         {
@@ -536,7 +529,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-11-30T17:43:59.411Z"
+      "scrapedAt": "2026-12-01T01:27:49.759Z"
     },
     {
       "shop": "Bike24",
@@ -544,7 +537,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-11-30T17:43:56.036Z"
+      "scrapedAt": "2026-12-01T01:27:48.525Z"
     },
     {
       "shop": "Decathlon",
@@ -552,7 +545,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-11-30T17:44:59.368Z"
+      "scrapedAt": "2026-12-01T01:28:52.081Z"
     }
   ]
 }
