@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T01:28:52.091Z",
-  "totalItems": 75,
+  "generatedAt": "2026-12-02T01:47:47.525Z",
+  "totalItems": 38,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-01T01:27:52.112Z"
+      "scrapedAt": "2026-12-02T01:46:48.362Z"
     },
     {
       "shop": "Bikester",
@@ -88,269 +88,24 @@
       "ok": true,
       "items": [
         {
-          "name": "Tahona 600 Diamant (2025) | Trekking E-bike",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-tahona-600-diamant-tenmoku-black-honey",
-          "price": 2352,
-          "currency": "EUR"
-        },
-        {
-          "name": "Territ Pro (2026) | Gravelbike",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/r-raymon-territ-pro-palemauve-saltwhite",
-          "price": 1229,
-          "currency": "EUR"
-        },
-        {
-          "name": "MACINA STYLE 730 Diamant | Trekking E-bike",
-          "brand": "KTM",
-          "url": "https://www.bikester.be/products/ktm-macina-style-730-diamant-black-matt-grey-orange",
-          "price": 2819,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nayta Ultra (2026) | 27,5/29 inch MTB Hardtail",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-nayta-ultra-anthracite-black",
-          "price": 739,
-          "currency": "EUR"
-        },
-        {
-          "name": "CPT 1.4 X Step (2025) | Compact E-bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-dark-navy-gls-2025",
-          "price": 1769,
-          "currency": "EUR"
-        },
-        {
-          "name": "CPT 1.4 X Step (2026) | Compact E-Bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
-          "price": 1769,
-          "currency": "EUR"
-        },
-        {
-          "name": "eRX 6.4 MS 630Wh (2026) | Trekking E-bike",
-          "brand": "Superior",
-          "url": "https://www.bikester.be/products/superior-erx-64-ms-630wh-gloss-black",
-          "price": 1999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nayta (2026) | 27,5 inch MTB Hardtail",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-nayta-mustard-lime-black-2025",
-          "price": 489,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nayta Ultra (2026) | 27,5/29 inch MTB Hardtail",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-nayta-ultra-anthracite-black",
-          "price": 739,
-          "currency": "EUR"
-        },
-        {
-          "name": "Territ Pro (2026) | Gravelbike",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/r-raymon-territ-pro-palemauve-saltwhite",
-          "price": 1229,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nayta Pro (2026)  | 29 inch MTB Hardtail",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-nayta-pro-rust-sulfur",
-          "price": 549,
-          "currency": "EUR"
-        },
-        {
-          "name": "Rove AL/DL (2026) | Gravelbike",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-rove-aldl-red",
-          "price": 699,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nayta (2026) | 27,5 inch MTB Hardtail",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-nayta-mustard-lime-black-2025",
-          "price": 489,
-          "currency": "EUR"
-        },
-        {
-          "name": "Rove (2026) | Gravelbike",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-rove-silver",
-          "price": 939,
-          "currency": "EUR"
-        },
-        {
-          "name": "Dew (2026) | Stadsfiets",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-dew-blue",
-          "price": 469,
-          "currency": "EUR"
-        },
-        {
-          "name": "Kirana Ultra (2026) | Racefiets",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-kirana-ultra-carmine-red-stealth",
-          "price": 2999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Tahona 600 Diamant (2025) | Trekking E-bike",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-tahona-600-diamant-tenmoku-black-honey",
-          "price": 2352,
-          "currency": "EUR"
-        },
-        {
-          "name": "CPT 1.4 X Step (2025) | Compact E-bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-dark-navy-gls-2025",
-          "price": 1769,
-          "currency": "EUR"
-        },
-        {
-          "name": "CPT 1.4 X Step (2026) | Compact E-Bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
-          "price": 1769,
-          "currency": "EUR"
-        },
-        {
-          "name": "RISE SL H30 (2026) | 29 inch E-MTB Fully",
-          "brand": "Orbea",
-          "url": "https://www.bikester.be/products/orbea-rise-sl-h30-diamant-540-diamond-black-splash-olive-green-matt",
-          "price": 3999,
-          "currency": "EUR"
-        },
-        {
-          "name": "MACINA SPORT 710 Diamant (2025) | Trekking E-bike",
-          "brand": "KTM",
-          "url": "https://www.bikester.be/products/ktm-macina-sport-710-diamant-green-purple-flip-matt-silver-blue",
-          "price": 2999,
-          "currency": "EUR"
-        },
-        {
-          "name": "eRX 6.4 MS 630Wh (2026) | Trekking E-bike",
-          "brand": "Superior",
-          "url": "https://www.bikester.be/products/superior-erx-64-ms-630wh-gloss-black",
-          "price": 1999,
-          "currency": "EUR"
-        },
-        {
-          "name": "eRX 6.4 MS 630Wh (2026) | Trekking E-bike",
-          "brand": "Superior",
-          "url": "https://www.bikester.be/products/superior-erx-6-4-ms-630wh-gloss-soft-green",
-          "price": 1999,
-          "currency": "EUR"
-        },
-        {
-          "name": "4FORTY Mips Solid zwart MTB Helm",
-          "brand": "Bell",
-          "url": "https://www.bikester.be/products/bell-4forty-mips-mtb-helm-solid-black",
-          "price": 69.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Fixture II Y jeugdhelm",
-          "brand": "Giro",
-          "url": "https://www.bikester.be/products/giro-fixture-ii-y-matte-green-rush",
-          "price": 42.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "DEEMAX ENDURO LS JERSEY M | Heren fietsjersey lange mouwen",
-          "brand": "Mavic",
-          "url": "https://www.bikester.be/products/mavic-deemax-enduro-ls-jersey-m-camo-iron-gate",
-          "price": 29.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "ATX WS Baggy Shorts CMPT | Heren MTB Shorts",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-atx-ws-baggy-shorts-cmpt-khaki",
-          "price": 19.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "ATX WS CMPT | Dames MTB Shorts",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-atx-ws-baggy-shorts-cmpt-violet",
-          "price": 19.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Charge elleboogbeschermers",
-          "brand": "Race Face",
-          "url": "https://www.bikester.be/products/race-face-charge-ellenbogenprotektoren-schwarz",
-          "price": 14.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Pomp Road PRO - Minipomp",
-          "brand": "RFR",
-          "url": "https://www.bikester.be/products/rfr-pumpe-road-pro-orange-2023",
-          "price": 9.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Pomp HPA All in one - Minipomp",
-          "brand": "RFR",
-          "url": "https://www.bikester.be/products/rfr-pumpe-hpa-all-in-one",
-          "price": 14.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Iven Chain 8210/85 Kettingslot zwart",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-iven-chain-8210-85-kettenschloss-schwarz",
-          "price": 64.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Xberg 25 Rugzak dragerstas",
-          "brand": "deuter",
-          "url": "https://www.bikester.be/products/deuter-xberg-25-raisin-caspia",
-          "price": 139.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Bidonhouder HPP mat zwart´n´classic green",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-flaschenhalter-hpp-matt-black-n-classic-green",
-          "price": 5.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Fietscomputer CMPT",
-          "brand": "RFR",
-          "url": "https://www.bikester.be/products/rfr-fahrradcomputer-cmpt-blue-2023",
-          "price": 6.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Bidonhouder HPP mat groen´n´glossy zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-flaschenhalter-hpp-matt-green-n-glossy-black-2023",
-          "price": 5.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Voorvorkspatbord VANE voor 29\" black´n´blue",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-steckschutzblech-vane-vorne-29-black-n-blue",
-          "price": 8.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
           "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nuroad C:62 ONE (2027) | Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
+          "price": 1999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Kathmandu Hybrid ONE11 HPC Pro 800 Easy Entry (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one11-hpc-pro-800-easy-entry-slabgreynblack",
+          "price": 4199,
           "currency": "EUR"
         },
         {
@@ -361,10 +116,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE77 HPC AT 800 (2027) | 27,5 / 29 inch E-MTB Fully",
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one77-hpc-at-800-carbon-n-white",
-          "price": 7199,
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Kathmandu Hybrid ONE 800 Diamant (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one-800-diamant-cedern-chrome",
+          "price": 3199,
           "currency": "EUR"
         },
         {
@@ -375,161 +137,140 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "name": "Kathmandu Hybrid ONE11 HPC Pro 800 (2027) | Trekking E-bike",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
-          "price": 4999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nuride Hybrid EXC 800 Diamant (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuride-hybrid-exc-800-diamant-coal-n-chrome",
-          "price": 3799,
-          "currency": "EUR"
-        },
-        {
-          "name": "Aim Pro (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-pro-grey-n-black",
-          "price": 599,
-          "currency": "EUR"
-        },
-        {
-          "name": "Attain C:62 SLX (2027) | Racefiets",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-attain-c62-slx-metallicwhite-n-black",
-          "price": 2499,
+          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one11-hpc-pro-800-slabgreynblack",
+          "price": 4199,
           "currency": "EUR"
         },
         {
           "name": "Territ Pro (2026) | Gravelbike",
           "brand": "Raymon",
           "url": "https://www.bikester.be/products/r-raymon-territ-pro-palemauve-saltwhite",
-          "price": 1229,
+          "price": 1099,
           "currency": "EUR"
         },
         {
           "name": "Rove ST MicroShift (2026) (2025) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-st-microshift-black",
-          "price": 849,
+          "price": 799,
           "currency": "EUR"
         },
         {
           "name": "Rove AL (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-al-blue",
-          "price": 649,
+          "price": 479,
           "currency": "EUR"
         },
         {
           "name": "Rove AL/DL (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-aldl-red",
-          "price": 699,
+          "price": 619,
           "currency": "EUR"
         },
         {
           "name": "Gravix Pro 1 (2027) | Gravelbike",
           "brand": "Serious",
           "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-schwarz-matt",
-          "price": 1099,
+          "price": 1049,
           "currency": "EUR"
         },
         {
           "name": "Rove (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-silver",
-          "price": 939,
+          "price": 779,
           "currency": "EUR"
         },
         {
           "name": "Gravix Pro 2 (2027) | Gravelbike",
           "brand": "Serious",
           "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
-          "price": 1199,
+          "price": 1099,
           "currency": "EUR"
         },
         {
           "name": "Gravix Pro 2 (2027) | Gravelbike",
           "brand": "Serious",
           "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-dark-grey-blue",
-          "price": 1249,
+          "price": 1099,
           "currency": "EUR"
         },
         {
           "name": "Verlichtingsset PRO 30",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-30",
-          "price": 33.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Bordo Big 6000K/120 vouwslot + houder SH",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
-          "price": 102.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Fietsenstandaard FM",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
-          "price": 25.99,
+          "price": 28.99,
           "currency": "EUR"
         },
         {
           "name": "Bordo 6000K/90 vouwslot + houder SH",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-6000k-90-sh-faltschloss-schwarz",
-          "price": 85.99,
+          "price": 80.99,
           "currency": "EUR"
         },
         {
           "name": "Verlichtingsset PRO 100",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
-          "price": 56.99,
+          "price": 53.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Fietsenstandaard FM",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
+          "price": 24.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bordo Big 6000K/120 vouwslot + houder SH",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
+          "price": 92.99,
           "currency": "EUR"
         },
         {
           "name": "Fietsenstandaard Cubestand CMPT",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
-          "price": 22.95,
+          "price": 21.99,
           "currency": "EUR"
         },
         {
           "name": "Fietsenstandaard FM PRO",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm-pro",
-          "price": 27.99,
+          "price": 25.99,
           "currency": "EUR"
         },
         {
           "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 89.99,
+          "price": 80.99,
           "currency": "EUR"
         },
         {
           "name": "Bagagedragermand 20 RILink",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-gepacktragerkorb-20-rilink",
-          "price": 27.99,
+          "price": 25.99,
           "currency": "EUR"
         },
         {
-          "name": "Bordo Granit 6500K/120 SH vouwslot",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
-          "price": 149.99,
+          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
+          "price": 125.99,
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-01T01:27:49.759Z"
+      "scrapedAt": "2026-12-02T01:46:44.828Z"
     },
     {
       "shop": "Bike24",
@@ -537,7 +278,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-01T01:27:48.525Z"
+      "scrapedAt": "2026-12-02T01:46:43.909Z"
     },
     {
       "shop": "Decathlon",
@@ -545,7 +286,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-01T01:28:52.081Z"
+      "scrapedAt": "2026-12-02T01:47:47.515Z"
     }
   ]
 }
