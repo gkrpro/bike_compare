@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:39:26.898Z",
+  "generatedAt": "2026-12-04T07:38:40.065Z",
   "totalItems": 38,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-03T06:38:27.199Z"
+      "scrapedAt": "2026-12-04T07:37:40.388Z"
     },
     {
       "shop": "Bikester",
@@ -95,17 +95,24 @@
           "currency": "EUR"
         },
         {
-          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
-          "price": 599,
-          "currency": "EUR"
-        },
-        {
           "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
           "price": 4399,
+          "currency": "EUR"
+        },
+        {
+          "name": "Kathmandu Hybrid ONE11 HPC Pro 800 Easy Entry (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one11-hpc-pro-800-easy-entry-slabgreynblack",
+          "price": 4199,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
+          "price": 599,
           "currency": "EUR"
         },
         {
@@ -123,35 +130,28 @@
           "currency": "EUR"
         },
         {
-          "name": "Kathmandu Hybrid ONE 800 Diamant (2027) | Trekking E-bike",
+          "name": "Touring Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one-800-diamant-cedern-chrome",
-          "price": 3199,
+          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
+          "price": 2999,
           "currency": "EUR"
         },
         {
-          "name": "Nuroad Hybrid C:62 EXC 400X (2027) | E-Gravelbike",
+          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuroad-hybrid-c62-exc-400x-tropicalteal-n-black",
-          "price": 4499,
-          "currency": "EUR"
-        },
-        {
-          "name": "Kathmandu Hybrid ONE11 HPC Pro 800 (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one11-hpc-pro-800-slabgreynblack",
-          "price": 4199,
+          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
+          "price": 499,
           "currency": "EUR"
         },
         {
           "name": "Territ Pro (2026) | Gravelbike",
           "brand": "Raymon",
           "url": "https://www.bikester.be/products/r-raymon-territ-pro-palemauve-saltwhite",
-          "price": 1099,
+          "price": 1229,
           "currency": "EUR"
         },
         {
-          "name": "Rove ST MicroShift (2026) (2025) | Gravelbike",
+          "name": "Rove ST MicroShift (2026) (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-st-microshift-black",
           "price": 799,
@@ -214,13 +214,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard FM",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
-          "price": 24.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Fietsenstandaard Cubestand CMPT",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
@@ -228,10 +221,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragermand 20 RILink",
+          "name": "Fietsenstandaard FM",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-20-rilink",
-          "price": 25.99,
+          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
+          "price": 24.99,
           "currency": "EUR"
         },
         {
@@ -249,17 +242,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo Granit 6500K/120 SH vouwslot",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
-          "price": 134.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Fietsenstandaard FM PRO",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm-pro",
           "price": 25.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
+          "price": 125.99,
           "currency": "EUR"
         },
         {
@@ -268,9 +261,16 @@
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
           "price": 80.99,
           "currency": "EUR"
+        },
+        {
+          "name": "Iven Chain 8210/85 Kettingslot zwart",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-iven-chain-8210-85-kettenschloss-schwarz",
+          "price": 60.99,
+          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-03T06:38:25.249Z"
+      "scrapedAt": "2026-12-04T07:37:37.182Z"
     },
     {
       "shop": "Bike24",
@@ -278,7 +278,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-03T06:38:23.108Z"
+      "scrapedAt": "2026-12-04T07:37:36.051Z"
     },
     {
       "shop": "Decathlon",
@@ -286,7 +286,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-03T06:39:26.889Z"
+      "scrapedAt": "2026-12-04T07:38:40.058Z"
     }
   ]
 }
