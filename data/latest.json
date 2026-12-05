@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:31:48.132Z",
+  "generatedAt": "2026-12-05T06:49:09.285Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-04T20:30:48.261Z"
+      "scrapedAt": "2026-12-05T06:48:10.062Z"
     },
     {
       "shop": "Bikester",
@@ -207,24 +207,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
-          "price": 4399,
-          "currency": "EUR"
-        },
-        {
-          "name": "Kathmandu Hybrid ONE11 HPC Pro 800 Easy Entry (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one11-hpc-pro-800-easy-entry-slabgreynblack",
-          "price": 4199,
-          "currency": "EUR"
-        },
-        {
           "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
           "price": 599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
+          "price": 4399,
           "currency": "EUR"
         },
         {
@@ -253,6 +246,13 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
           "price": 499,
+          "currency": "EUR"
+        },
+        {
+          "name": "Kathmandu Hybrid ONE 800 Diamant (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one-800-diamant-cedern-chrome",
+          "price": 3199,
           "currency": "EUR"
         },
         {
@@ -326,13 +326,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard Cubestand CMPT",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
-          "price": 21.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Fietsenstandaard FM",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
@@ -340,17 +333,24 @@
           "currency": "EUR"
         },
         {
-          "name": "Verlichtingsset PRO 100",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
-          "price": 53.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
           "price": 92.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Fietsenstandaard Cubestand CMPT",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
+          "price": 21.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Verlichtingsset PRO 100",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
+          "price": 53.99,
           "currency": "EUR"
         },
         {
@@ -368,21 +368,21 @@
           "currency": "EUR"
         },
         {
-          "name": "E-bike voorlicht PRO-E 150 X-Connect zwart",
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
           "price": 80.99,
           "currency": "EUR"
         },
         {
-          "name": "Iven Chain 8210/85 Kettingslot zwart",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-iven-chain-8210-85-kettenschloss-schwarz",
-          "price": 60.99,
+          "name": "Bagagedragerstas CITY 8+7 RILink",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-7-rilink",
+          "price": 72.99,
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-04T20:30:46.880Z"
+      "scrapedAt": "2026-12-05T06:48:07.885Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-04T20:30:44.692Z"
+      "scrapedAt": "2026-12-05T06:48:05.722Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-04T20:31:48.124Z"
+      "scrapedAt": "2026-12-05T06:49:09.274Z"
     }
   ]
 }
