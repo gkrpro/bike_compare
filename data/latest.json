@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:49:09.285Z",
+  "generatedAt": "2026-12-05T20:06:22.640Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-05T06:48:10.062Z"
+      "scrapedAt": "2026-12-05T20:05:22.741Z"
     },
     {
       "shop": "Bikester",
@@ -102,7 +102,7 @@
           "currency": "EUR"
         },
         {
-          "name": "CPT 1.4 X Step (2025) | Compact E-bike",
+          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
           "brand": "BESV",
           "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-dark-navy-gls-2025",
           "price": 1499,
@@ -116,7 +116,7 @@
           "currency": "EUR"
         },
         {
-          "name": "CPT 1.4 X Step (2025) | Compact E-bike",
+          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
           "brand": "BESV",
           "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
           "price": 1499,
@@ -382,7 +382,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-05T06:48:07.885Z"
+      "scrapedAt": "2026-12-05T20:05:20.636Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-05T06:48:05.722Z"
+      "scrapedAt": "2026-12-05T20:05:18.910Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-05T06:49:09.274Z"
+      "scrapedAt": "2026-12-05T20:06:22.634Z"
     }
   ]
 }
