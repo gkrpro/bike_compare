@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:06:22.640Z",
+  "generatedAt": "2026-12-06T06:36:43.166Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-05T20:05:22.741Z"
+      "scrapedAt": "2026-12-06T06:35:43.137Z"
     },
     {
       "shop": "Bikester",
@@ -214,13 +214,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
-          "price": 4399,
-          "currency": "EUR"
-        },
-        {
           "name": "Nuroad C:62 ONE (2027) | Gravelbike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
@@ -228,10 +221,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
-          "price": 4999,
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
+          "price": 4399,
           "currency": "EUR"
         },
         {
@@ -239,6 +232,13 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
           "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
           "currency": "EUR"
         },
         {
@@ -305,10 +305,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 1 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-grey-yell-green",
-          "price": 1049,
+          "name": "Nuroad C:62 ONE (2027) | Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
+          "price": 1999,
           "currency": "EUR"
         },
         {
@@ -361,13 +361,6 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
-          "price": 125.99,
-          "currency": "EUR"
-        },
-        {
           "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
@@ -375,14 +368,21 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragerstas CITY 8+7 RILink",
+          "name": "Bagagedragermand 30 Trunk RILink 2.0",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-7-rilink",
-          "price": 72.99,
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
+          "price": 27.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
+          "price": 125.99,
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-05T20:05:20.636Z"
+      "scrapedAt": "2026-12-06T06:35:41.363Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-05T20:05:18.910Z"
+      "scrapedAt": "2026-12-06T06:35:39.518Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-05T20:06:22.634Z"
+      "scrapedAt": "2026-12-06T06:36:43.153Z"
     }
   ]
 }
