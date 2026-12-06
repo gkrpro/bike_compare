@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T06:36:43.166Z",
-  "totalItems": 54,
+  "generatedAt": "2026-12-06T20:05:04.533Z",
+  "totalItems": 53,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-06T06:35:43.137Z"
+      "scrapedAt": "2026-12-06T20:04:05.096Z"
     },
     {
       "shop": "Bikester",
@@ -144,7 +144,7 @@
           "currency": "EUR"
         },
         {
-          "name": "Nayta Ultra (2026) | 27,5/29 inch MTB Hardtail",
+          "name": "Nayta Ultra (2026)  | 27,5/29 inch MTB Hardtail",
           "brand": "Raymon",
           "url": "https://www.bikester.be/products/raymon-nayta-ultra-anthracite-black",
           "price": 629,
@@ -193,7 +193,7 @@
           "currency": "EUR"
         },
         {
-          "name": "Nayta Pro (2026)  | 29 inch MTB Hardtail",
+          "name": "Nayta Pro (2026)  | 29 inch MTB hardtail",
           "brand": "Raymon",
           "url": "https://www.bikester.be/products/raymon-nayta-pro-rust-sulfur",
           "price": 509,
@@ -368,13 +368,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragermand 30 Trunk RILink 2.0",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
-          "price": 27.99,
-          "currency": "EUR"
-        },
-        {
           "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
@@ -382,7 +375,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-06T06:35:41.363Z"
+      "scrapedAt": "2026-12-06T20:04:03.580Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +383,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-06T06:35:39.518Z"
+      "scrapedAt": "2026-12-06T20:04:01.027Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +391,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-06T06:36:43.153Z"
+      "scrapedAt": "2026-12-06T20:05:04.524Z"
     }
   ]
 }
