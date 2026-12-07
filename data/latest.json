@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T20:05:04.533Z",
-  "totalItems": 53,
+  "generatedAt": "2026-12-07T07:06:26.227Z",
+  "totalItems": 54,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-06T20:04:05.096Z"
+      "scrapedAt": "2026-12-07T07:05:26.735Z"
     },
     {
       "shop": "Bikester",
@@ -242,17 +242,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
-          "price": 499,
-          "currency": "EUR"
-        },
-        {
           "name": "Kathmandu Hybrid ONE 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one-800-diamant-cedern-chrome",
           "price": 3199,
+          "currency": "EUR"
+        },
+        {
+          "name": "Kathmandu Hybrid ONE11 HPC Pro 800 (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one11-hpc-pro-800-slabgreynblack",
+          "price": 4199,
           "currency": "EUR"
         },
         {
@@ -298,17 +298,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 2 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
-          "price": 1099,
-          "currency": "EUR"
-        },
-        {
           "name": "Nuroad C:62 ONE (2027) | Gravelbike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
           "price": 1999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Gravix Pro 1 (2027) | Gravelbike",
+          "brand": "Serious",
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-grey-yell-green",
+          "price": 1049,
           "currency": "EUR"
         },
         {
@@ -333,17 +333,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
-          "price": 92.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Fietsenstandaard Cubestand CMPT",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
           "price": 21.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
+          "price": 92.99,
           "currency": "EUR"
         },
         {
@@ -368,6 +368,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Bordo Granit 6500K/120 SH vouwslot",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
+          "price": 134.99,
+          "currency": "EUR"
+        },
+        {
           "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
@@ -375,7 +382,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-06T20:04:03.580Z"
+      "scrapedAt": "2026-12-07T07:05:25.443Z"
     },
     {
       "shop": "Bike24",
@@ -383,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-06T20:04:01.027Z"
+      "scrapedAt": "2026-12-07T07:05:22.625Z"
     },
     {
       "shop": "Decathlon",
@@ -391,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-06T20:05:04.524Z"
+      "scrapedAt": "2026-12-07T07:06:26.218Z"
     }
   ]
 }
