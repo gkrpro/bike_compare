@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:28:29.736Z",
+  "generatedAt": "2026-12-09T20:16:39.357Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-09T03:27:30.418Z"
+      "scrapedAt": "2026-12-09T20:15:40.423Z"
     },
     {
       "shop": "Bikester",
@@ -214,13 +214,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Nuroad C:62 ONE (2027) | Gravelbike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
-          "price": 1999,
-          "currency": "EUR"
-        },
-        {
           "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
@@ -232,6 +225,13 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
           "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nuroad C:62 ONE (2027) | Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
+          "price": 1999,
           "currency": "EUR"
         },
         {
@@ -333,17 +333,17 @@
           "currency": "EUR"
         },
         {
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
+          "currency": "EUR"
+        },
+        {
           "name": "Fietsenstandaard FM",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
           "price": 24.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Fietsenstandaard Cubestand CMPT",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
-          "price": 21.99,
           "currency": "EUR"
         },
         {
@@ -361,16 +361,16 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 80.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bordo Granit 6500K/120 SH vouwslot",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
+          "price": 134.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "AURA 120 + HIRO 50 LINK verlichtingsset",
+          "brand": "SIGMA",
+          "url": "https://www.bikester.be/products/sigma-aura-120-hiro-50-link-beleuchtungsset",
           "price": 134.99,
           "currency": "EUR"
         },
@@ -382,7 +382,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-09T03:27:27.808Z"
+      "scrapedAt": "2026-12-09T20:15:38.045Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-09T03:27:26.232Z"
+      "scrapedAt": "2026-12-09T20:15:36.045Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-09T03:28:29.727Z"
+      "scrapedAt": "2026-12-09T20:16:39.348Z"
     }
   ]
 }
