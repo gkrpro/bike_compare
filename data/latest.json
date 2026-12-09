@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:55:01.976Z",
+  "generatedAt": "2026-12-09T03:28:29.736Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-08T17:54:04.562Z"
+      "scrapedAt": "2026-12-09T03:27:30.418Z"
     },
     {
       "shop": "Bikester",
@@ -382,7 +382,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-08T17:54:01.342Z"
+      "scrapedAt": "2026-12-09T03:27:27.808Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-08T17:53:58.319Z"
+      "scrapedAt": "2026-12-09T03:27:26.232Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-08T17:55:01.968Z"
+      "scrapedAt": "2026-12-09T03:28:29.727Z"
     }
   ]
 }
