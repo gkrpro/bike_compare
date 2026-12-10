@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:16:39.357Z",
+  "generatedAt": "2026-12-10T13:45:40.630Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-09T20:15:40.423Z"
+      "scrapedAt": "2026-12-10T13:44:40.953Z"
     },
     {
       "shop": "Bikester",
@@ -333,13 +333,6 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 80.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Fietsenstandaard FM",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
@@ -347,10 +340,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Verlichtingsset PRO 100",
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
-          "price": 53.99,
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
           "currency": "EUR"
         },
         {
@@ -358,6 +351,13 @@
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm-pro",
           "price": 25.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Verlichtingsset PRO 100",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
+          "price": 53.99,
           "currency": "EUR"
         },
         {
@@ -382,7 +382,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-09T20:15:38.045Z"
+      "scrapedAt": "2026-12-10T13:44:39.547Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-09T20:15:36.045Z"
+      "scrapedAt": "2026-12-10T13:44:37.100Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-09T20:16:39.348Z"
+      "scrapedAt": "2026-12-10T13:45:40.621Z"
     }
   ]
 }
