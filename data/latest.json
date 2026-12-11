@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:45:40.630Z",
+  "generatedAt": "2026-12-11T09:01:13.794Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-10T13:44:40.953Z"
+      "scrapedAt": "2026-12-11T09:00:13.817Z"
     },
     {
       "shop": "Bikester",
@@ -95,7 +95,7 @@
           "currency": "EUR"
         },
         {
-          "name": "RISE SL H30 (2026)  | 29 inch E-MTB Fully",
+          "name": "RISE SL H30 (2026) | 29 inch E-MTB Fully",
           "brand": "Orbea",
           "url": "https://www.bikester.be/products/orbea-rise-sl-h30-diamant-540-diamond-black-splash-olive-green-matt",
           "price": 3229,
@@ -144,7 +144,7 @@
           "currency": "EUR"
         },
         {
-          "name": "Nayta Ultra (2026)  | 27,5/29 inch MTB Hardtail",
+          "name": "Nayta Ultra (2026) | 27,5/29 inch MTB Hardtail",
           "brand": "Raymon",
           "url": "https://www.bikester.be/products/raymon-nayta-ultra-anthracite-black",
           "price": 629,
@@ -186,14 +186,14 @@
           "currency": "EUR"
         },
         {
-          "name": "Rove ST MicroShift (2026) (2026) | Gravelbike",
+          "name": "Rove ST MicroShift (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-st-microshift-black",
           "price": 799,
           "currency": "EUR"
         },
         {
-          "name": "Nayta Pro (2026)  | 29 inch MTB hardtail",
+          "name": "Nayta Pro (2026)  | 29 inch MTB Hardtail",
           "brand": "Raymon",
           "url": "https://www.bikester.be/products/raymon-nayta-pro-rust-sulfur",
           "price": 509,
@@ -207,10 +207,31 @@
           "currency": "EUR"
         },
         {
+          "name": "Reaction Hybrid Pro 800 FE Diamant (2027)  | 27,5/29 inch E-MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-reaction-hybrid-pro-800-fe-diamant-silverdust-n-prism",
+          "price": 3399,
+          "currency": "EUR"
+        },
+        {
           "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
           "price": 599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
+          "price": 499,
           "currency": "EUR"
         },
         {
@@ -235,27 +256,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
-          "price": 4999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nuroad Hybrid C:62 EXC 400X (2027) | E-Gravelbike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuroad-hybrid-c62-exc-400x-tropicalteal-n-black",
-          "price": 4499,
-          "currency": "EUR"
-        },
-        {
-          "name": "Kathmandu Hybrid ONE11 HPC Pro 800 (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one11-hpc-pro-800-slabgreynblack",
-          "price": 4199,
-          "currency": "EUR"
-        },
-        {
           "name": "Territ Pro (2026) | Gravelbike",
           "brand": "Raymon",
           "url": "https://www.bikester.be/products/r-raymon-territ-pro-palemauve-saltwhite",
@@ -263,7 +263,7 @@
           "currency": "EUR"
         },
         {
-          "name": "Rove ST MicroShift (2026) (2026) | Gravelbike",
+          "name": "Rove ST MicroShift (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-st-microshift-black",
           "price": 799,
@@ -298,17 +298,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 1 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-grey-yell-green",
-          "price": 1049,
-          "currency": "EUR"
-        },
-        {
           "name": "Gravix Pro 2 (2027) | Gravelbike",
           "brand": "Serious",
           "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
           "price": 1099,
+          "currency": "EUR"
+        },
+        {
+          "name": "Gravix Pro 1 (2027) | Gravelbike",
+          "brand": "Serious",
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-grey-yell-green",
+          "price": 1049,
           "currency": "EUR"
         },
         {
@@ -333,6 +333,13 @@
           "currency": "EUR"
         },
         {
+          "name": "AURA 120 + HIRO 50 LINK verlichtingsset",
+          "brand": "SIGMA",
+          "url": "https://www.bikester.be/products/sigma-aura-120-hiro-50-link-beleuchtungsset",
+          "price": 134.99,
+          "currency": "EUR"
+        },
+        {
           "name": "Fietsenstandaard FM",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
@@ -354,13 +361,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Verlichtingsset PRO 100",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
-          "price": 53.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bordo Granit 6500K/120 SH vouwslot",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
@@ -368,21 +368,21 @@
           "currency": "EUR"
         },
         {
-          "name": "AURA 120 + HIRO 50 LINK verlichtingsset",
-          "brand": "SIGMA",
-          "url": "https://www.bikester.be/products/sigma-aura-120-hiro-50-link-beleuchtungsset",
-          "price": 134.99,
+          "name": "Verlichtingsset PRO 100",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
+          "price": 53.99,
           "currency": "EUR"
         },
         {
-          "name": "AURA 70 + HIRO 30 verlichtingsset",
-          "brand": "SIGMA",
-          "url": "https://www.bikester.be/products/sigma-aura-70-hiro-30-beleuchtungsset",
-          "price": 75.99,
+          "name": "Aqua Back bagagedrager tas",
+          "brand": "VAUDE",
+          "url": "https://www.bikester.be/products/vaude-aqua-back-gepacktragertasche-blau-schwarz",
+          "price": 112.99,
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-10T13:44:39.547Z"
+      "scrapedAt": "2026-12-11T09:00:12.447Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-10T13:44:37.100Z"
+      "scrapedAt": "2026-12-11T09:00:10.194Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-10T13:45:40.621Z"
+      "scrapedAt": "2026-12-11T09:01:13.783Z"
     }
   ]
 }
