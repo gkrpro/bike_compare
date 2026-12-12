@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:01:13.794Z",
+  "generatedAt": "2026-12-12T05:29:34.908Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-11T09:00:13.817Z"
+      "scrapedAt": "2026-12-12T05:28:35.268Z"
     },
     {
       "shop": "Bikester",
@@ -298,17 +298,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 2 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
-          "price": 1099,
-          "currency": "EUR"
-        },
-        {
           "name": "Gravix Pro 1 (2027) | Gravelbike",
           "brand": "Serious",
           "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-grey-yell-green",
           "price": 1049,
+          "currency": "EUR"
+        },
+        {
+          "name": "Topstone 1 (2025) | Gravelbike",
+          "brand": "Cannondale",
+          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
+          "price": 1439,
           "currency": "EUR"
         },
         {
@@ -333,10 +333,10 @@
           "currency": "EUR"
         },
         {
-          "name": "AURA 120 + HIRO 50 LINK verlichtingsset",
-          "brand": "SIGMA",
-          "url": "https://www.bikester.be/products/sigma-aura-120-hiro-50-link-beleuchtungsset",
-          "price": 134.99,
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
           "currency": "EUR"
         },
         {
@@ -347,10 +347,24 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
+          "name": "Bordo Granit 6500K/120 SH vouwslot",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
+          "price": 134.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Fietsenstandaard Cubestand CMPT",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
+          "price": 21.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bagagedragermand 30 Trunk RILink 2.0",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 80.99,
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
+          "price": 27.99,
           "currency": "EUR"
         },
         {
@@ -361,28 +375,14 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo Granit 6500K/120 SH vouwslot",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
-          "price": 134.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Verlichtingsset PRO 100",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
           "price": 53.99,
           "currency": "EUR"
-        },
-        {
-          "name": "Aqua Back bagagedrager tas",
-          "brand": "VAUDE",
-          "url": "https://www.bikester.be/products/vaude-aqua-back-gepacktragertasche-blau-schwarz",
-          "price": 112.99,
-          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-11T09:00:12.447Z"
+      "scrapedAt": "2026-12-12T05:28:33.330Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-11T09:00:10.194Z"
+      "scrapedAt": "2026-12-12T05:28:31.234Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-11T09:01:13.783Z"
+      "scrapedAt": "2026-12-12T05:29:34.901Z"
     }
   ]
 }
