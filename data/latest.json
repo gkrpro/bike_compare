@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:29:34.908Z",
+  "generatedAt": "2026-12-12T21:49:57.540Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-12T05:28:35.268Z"
+      "scrapedAt": "2026-12-12T21:48:58.090Z"
     },
     {
       "shop": "Bikester",
@@ -207,17 +207,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Reaction Hybrid Pro 800 FE Diamant (2027)  | 27,5/29 inch E-MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-reaction-hybrid-pro-800-fe-diamant-silverdust-n-prism",
-          "price": 3399,
-          "currency": "EUR"
-        },
-        {
           "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
           "price": 599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Kathmandu Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-pro-800-easy-entry-smaragdgreynblack",
+          "price": 3599,
           "currency": "EUR"
         },
         {
@@ -354,13 +354,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard Cubestand CMPT",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-fahrradstander-cubestand-cmpt",
-          "price": 21.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bagagedragermand 30 Trunk RILink 2.0",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
@@ -380,9 +373,16 @@
           "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
           "price": 53.99,
           "currency": "EUR"
+        },
+        {
+          "name": "Aqua Back bagagedrager tas",
+          "brand": "VAUDE",
+          "url": "https://www.bikester.be/products/vaude-aqua-back-gepacktragertasche-blau-schwarz",
+          "price": 112.99,
+          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-12T05:28:33.330Z"
+      "scrapedAt": "2026-12-12T21:48:56.579Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-12T05:28:31.234Z"
+      "scrapedAt": "2026-12-12T21:48:54.184Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-12T05:29:34.901Z"
+      "scrapedAt": "2026-12-12T21:49:57.529Z"
     }
   ]
 }
