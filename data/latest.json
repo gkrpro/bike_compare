@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:49:57.540Z",
+  "generatedAt": "2026-12-13T12:27:31.202Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-12T21:48:58.090Z"
+      "scrapedAt": "2026-12-13T12:26:31.794Z"
     },
     {
       "shop": "Bikester",
@@ -284,13 +284,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 1 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-schwarz-matt",
-          "price": 1049,
-          "currency": "EUR"
-        },
-        {
           "name": "Rove (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-silver",
@@ -300,7 +293,7 @@
         {
           "name": "Gravix Pro 1 (2027) | Gravelbike",
           "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-grey-yell-green",
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-schwarz-matt",
           "price": 1049,
           "currency": "EUR"
         },
@@ -309,6 +302,13 @@
           "brand": "Cannondale",
           "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
           "price": 1439,
+          "currency": "EUR"
+        },
+        {
+          "name": "Gravix Pro 2 (2027) | Gravelbike",
+          "brand": "Serious",
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
+          "price": 1099,
           "currency": "EUR"
         },
         {
@@ -326,6 +326,13 @@
           "currency": "EUR"
         },
         {
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
+          "currency": "EUR"
+        },
+        {
           "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
@@ -333,10 +340,10 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
+          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 80.99,
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
+          "price": 125.99,
           "currency": "EUR"
         },
         {
@@ -347,24 +354,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo Granit 6500K/120 SH vouwslot",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
-          "price": 134.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bagagedragermand 30 Trunk RILink 2.0",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
           "price": 27.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Fietsenstandaard FM PRO",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm-pro",
-          "price": 25.99,
           "currency": "EUR"
         },
         {
@@ -375,14 +368,21 @@
           "currency": "EUR"
         },
         {
-          "name": "Aqua Back bagagedrager tas",
-          "brand": "VAUDE",
-          "url": "https://www.bikester.be/products/vaude-aqua-back-gepacktragertasche-blau-schwarz",
-          "price": 112.99,
+          "name": "Fietsenstandaard FM PRO",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-fahrradstander-fm-pro",
+          "price": 25.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bordo Granit 6500K/120 SH vouwslot",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
+          "price": 134.99,
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-12T21:48:56.579Z"
+      "scrapedAt": "2026-12-13T12:26:29.683Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-12T21:48:54.184Z"
+      "scrapedAt": "2026-12-13T12:26:27.669Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-12T21:49:57.529Z"
+      "scrapedAt": "2026-12-13T12:27:31.191Z"
     }
   ]
 }
