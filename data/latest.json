@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:27:31.202Z",
+  "generatedAt": "2026-12-14T07:31:06.622Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-13T12:26:31.794Z"
+      "scrapedAt": "2026-12-14T07:30:29.605Z"
     },
     {
       "shop": "Bikester",
@@ -326,13 +326,6 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 80.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
@@ -340,17 +333,10 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
-          "price": 125.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Fietsenstandaard FM",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
-          "price": 24.99,
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
           "currency": "EUR"
         },
         {
@@ -368,10 +354,24 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard FM PRO",
+          "name": "Fietsenstandaard FM",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm-pro",
-          "price": 25.99,
+          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
+          "price": 24.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
+          "price": 125.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bagagedragerzak CITY 8+16 RILink",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-16-rilink",
+          "price": 83.99,
           "currency": "EUR"
         },
         {
@@ -382,7 +382,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-13T12:26:29.683Z"
+      "scrapedAt": "2026-12-14T07:30:04.938Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-13T12:26:27.669Z"
+      "scrapedAt": "2026-12-14T07:30:02.963Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-13T12:27:31.191Z"
+      "scrapedAt": "2026-12-14T07:31:06.614Z"
     }
   ]
 }
