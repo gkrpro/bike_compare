@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:31:06.622Z",
+  "generatedAt": "2026-12-14T23:53:00.094Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-14T07:30:29.605Z"
+      "scrapedAt": "2026-12-14T23:52:00.764Z"
     },
     {
       "shop": "Bikester",
@@ -214,10 +214,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Kathmandu Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
+          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-pro-800-easy-entry-smaragdgreynblack",
-          "price": 3599,
+          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
+          "price": 499,
           "currency": "EUR"
         },
         {
@@ -225,13 +225,6 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
           "price": 4999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
-          "price": 499,
           "currency": "EUR"
         },
         {
@@ -253,6 +246,13 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
           "price": 1999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nuroad Hybrid C:62 EXC 400X (2027) | E-Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-hybrid-c62-exc-400x-tropicalteal-n-black",
+          "price": 4499,
           "currency": "EUR"
         },
         {
@@ -382,7 +382,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-14T07:30:04.938Z"
+      "scrapedAt": "2026-12-14T23:51:58.599Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-14T07:30:02.963Z"
+      "scrapedAt": "2026-12-14T23:51:56.509Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-14T07:31:06.614Z"
+      "scrapedAt": "2026-12-14T23:53:00.083Z"
     }
   ]
 }
