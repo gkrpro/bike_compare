@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:53:00.094Z",
+  "generatedAt": "2026-12-15T09:47:17.194Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-14T23:52:00.764Z"
+      "scrapedAt": "2026-12-15T09:46:18.451Z"
     },
     {
       "shop": "Bikester",
@@ -95,7 +95,7 @@
           "currency": "EUR"
         },
         {
-          "name": "RISE SL H30 (2026) | 29 inch E-MTB Fully",
+          "name": "RISE SL H30 (2026)  | 29 inch E-MTB Fully",
           "brand": "Orbea",
           "url": "https://www.bikester.be/products/orbea-rise-sl-h30-diamant-540-diamond-black-splash-olive-green-matt",
           "price": 3229,
@@ -242,17 +242,17 @@
           "currency": "EUR"
         },
         {
+          "name": "Aim SLX FE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-slx-fe-slateblack-n-chrome",
+          "price": 799,
+          "currency": "EUR"
+        },
+        {
           "name": "Nuroad C:62 ONE (2027) | Gravelbike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
           "price": 1999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nuroad Hybrid C:62 EXC 400X (2027) | E-Gravelbike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuroad-hybrid-c62-exc-400x-tropicalteal-n-black",
-          "price": 4499,
           "currency": "EUR"
         },
         {
@@ -291,13 +291,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 1 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-schwarz-matt",
-          "price": 1049,
-          "currency": "EUR"
-        },
-        {
           "name": "Topstone 1 (2025) | Gravelbike",
           "brand": "Cannondale",
           "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
@@ -309,6 +302,13 @@
           "brand": "Serious",
           "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
           "price": 1099,
+          "currency": "EUR"
+        },
+        {
+          "name": "Gravix Pro 1 (2027) | Gravelbike",
+          "brand": "Serious",
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-schwarz-matt",
+          "price": 1049,
           "currency": "EUR"
         },
         {
@@ -347,13 +347,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Verlichtingsset PRO 100",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
-          "price": 53.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Fietsenstandaard FM",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
@@ -361,10 +354,17 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "name": "Verlichtingsset PRO 100",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
-          "price": 125.99,
+          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
+          "price": 53.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bordo Granit 6500K/120 SH vouwslot",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
+          "price": 134.99,
           "currency": "EUR"
         },
         {
@@ -375,14 +375,14 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo Granit 6500K/120 SH vouwslot",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
-          "price": 134.99,
+          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
+          "price": 125.99,
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-14T23:51:58.599Z"
+      "scrapedAt": "2026-12-15T09:46:16.091Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-14T23:51:56.509Z"
+      "scrapedAt": "2026-12-15T09:46:13.709Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-14T23:53:00.083Z"
+      "scrapedAt": "2026-12-15T09:47:17.188Z"
     }
   ]
 }
