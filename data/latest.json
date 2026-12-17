@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:40:10.926Z",
-  "totalItems": 38,
+  "generatedAt": "2026-12-17T21:55:18.242Z",
+  "totalItems": 61,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,13 +80,174 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-17T12:39:11.644Z"
+      "scrapedAt": "2026-12-17T21:54:19.267Z"
     },
     {
       "shop": "Bikester",
       "sourceUrl": "https://www.bikester.be/",
       "ok": true,
       "items": [
+        {
+          "name": "Tahona 600 Diamant (2025) | Trekking E-bike",
+          "brand": "Raymon",
+          "url": "https://www.bikester.be/products/raymon-tahona-600-diamant-tenmoku-black-honey",
+          "price": 1999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Territ Pro (2026) | Gravelbike",
+          "brand": "Raymon",
+          "url": "https://www.bikester.be/products/r-raymon-territ-pro-palemauve-saltwhite",
+          "price": 1369,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nayta Ultra (2026) | 27,5/29 inch MTB Hardtail",
+          "brand": "Raymon",
+          "url": "https://www.bikester.be/products/raymon-nayta-ultra-anthracite-black",
+          "price": 699,
+          "currency": "EUR"
+        },
+        {
+          "name": "CPT 1.4 X Step (2025) | Compact E-bike",
+          "brand": "BESV",
+          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-dark-navy-gls-2025",
+          "price": 1499,
+          "currency": "EUR"
+        },
+        {
+          "name": "Rove AL/DL (2026) | Gravelbike",
+          "brand": "Kona",
+          "url": "https://www.bikester.be/products/kona-rove-aldl-red",
+          "price": 689,
+          "currency": "EUR"
+        },
+        {
+          "name": "MACINA STYLE 730 Diamant | Trekking E-bike",
+          "brand": "KTM",
+          "url": "https://www.bikester.be/products/ktm-macina-style-730-diamant-black-matt-grey-orange",
+          "price": 2669,
+          "currency": "EUR"
+        },
+        {
+          "name": "MACINA STYLE 740 Diamant | Trekking E-bike",
+          "brand": "KTM",
+          "url": "https://www.bikester.be/products/ktm-macina-style-740-diamant-machine-grey-silver-blue",
+          "price": 2389,
+          "currency": "EUR"
+        },
+        {
+          "name": "Dew (2026) | Stadsfiets",
+          "brand": "Kona",
+          "url": "https://www.bikester.be/products/kona-dew-blue",
+          "price": 439,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-dreamnblack",
+          "price": 4999,
+          "currency": "EUR"
+        },
+        {
+          "name": "ENTICE 3 ADVANCE Wave 600 (2027) | Trekking E-bike",
+          "brand": "Kalkhoff",
+          "url": "https://www.bikester.be/products/kalkhoff-entice-3-advance-wave-600-moonstonegrey-matt",
+          "price": 2969,
+          "currency": "EUR"
+        },
+        {
+          "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
+          "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
+          "price": 4399,
+          "currency": "EUR"
+        },
+        {
+          "name": "Touring Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
+          "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nuroad Hybrid C:62 Race 400X (2027) | E-Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-hybrid-c62-race-400x-oldgreyngrey",
+          "price": 3999,
+          "currency": "EUR"
+        },
+        {
+          "name": "TERRA H40 1X (2027) | Racefiets",
+          "brand": "Orbea",
+          "url": "https://www.bikester.be/products/orbea-terra-h40-1x-diamond-black-diamond-cview-gloss-2027",
+          "price": 1529,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nuroad C:62 ONE (2027) | Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-c62-one-hintofmint-n-green",
+          "price": 1999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-one-fe-metallicwhite-n-black",
+          "price": 599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
+          "price": 599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
+          "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
+          "price": 499,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
+          "price": 4399,
+          "currency": "EUR"
+        },
+        {
+          "name": "Touring Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
+          "price": 2999,
+          "currency": "EUR"
+        },
         {
           "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
@@ -270,7 +431,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-17T12:39:10.322Z"
+      "scrapedAt": "2026-12-17T21:54:16.339Z"
     },
     {
       "shop": "Bike24",
@@ -278,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-17T12:39:07.288Z"
+      "scrapedAt": "2026-12-17T21:54:14.698Z"
     },
     {
       "shop": "Decathlon",
@@ -286,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-17T12:40:10.916Z"
+      "scrapedAt": "2026-12-17T21:55:18.235Z"
     }
   ]
 }
