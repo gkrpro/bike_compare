@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T05:10:29.243Z",
-  "totalItems": 54,
+  "generatedAt": "2026-12-17T12:40:10.926Z",
+  "totalItems": 38,
   "shops": [
     {
       "shop": "Cyclovia",
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-17T05:09:29.474Z"
+      "scrapedAt": "2026-12-17T12:39:11.644Z"
     },
     {
       "shop": "Bikester",
@@ -88,115 +88,10 @@
       "ok": true,
       "items": [
         {
-          "name": "Tahona 600 Diamant (2025) | Trekking E-bike",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-tahona-600-diamant-tenmoku-black-honey",
-          "price": 1999,
-          "currency": "EUR"
-        },
-        {
-          "name": "RISE SL H30 (2026)  | 29 inch E-MTB Fully",
-          "brand": "Orbea",
-          "url": "https://www.bikester.be/products/orbea-rise-sl-h30-diamant-540-diamond-black-splash-olive-green-matt",
-          "price": 3229,
-          "currency": "EUR"
-        },
-        {
-          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-dark-navy-gls-2025",
-          "price": 1499,
-          "currency": "EUR"
-        },
-        {
-          "name": "eRX 6.4 MS 630Wh (2026) | Trekking E-bike",
-          "brand": "Superior",
-          "url": "https://www.bikester.be/products/superior-erx-6-4-ms-630wh-gloss-soft-green",
-          "price": 1799,
-          "currency": "EUR"
-        },
-        {
-          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
-          "price": 1499,
-          "currency": "EUR"
-        },
-        {
-          "name": "eRX 6.4 MS 630Wh (2026) | Trekking E-bike",
-          "brand": "Superior",
-          "url": "https://www.bikester.be/products/superior-erx-64-ms-630wh-gloss-black",
-          "price": 1799,
-          "currency": "EUR"
-        },
-        {
-          "name": "MACINA SPORT 710 Diamant (2025) | Trekking E-bike",
-          "brand": "KTM",
-          "url": "https://www.bikester.be/products/ktm-macina-sport-710-diamant-green-purple-flip-matt-silver-blue",
-          "price": 2829,
-          "currency": "EUR"
-        },
-        {
-          "name": "MACINA SPORT 710 Trapez (2025) | Trekking E-Bike",
-          "brand": "KTM",
-          "url": "https://www.bikester.be/products/ktm-macina-sport-710-trapez-green-purple-flip-matt-silver-blue",
-          "price": 2829,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nayta Ultra (2026) | 27,5/29 inch MTB Hardtail",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-nayta-ultra-anthracite-black",
-          "price": 629,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nayta (2026)  | 29 inch MTB Hardtail",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-nayta-mustard-lime-black-2025",
-          "price": 399,
-          "currency": "EUR"
-        },
-        {
-          "name": "Rove AL/DL (2026) | Gravelbike",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-rove-aldl-red",
-          "price": 619,
-          "currency": "EUR"
-        },
-        {
-          "name": "Dew (2026) | Stadsfiets",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-dew-blue",
-          "price": 399,
-          "currency": "EUR"
-        },
-        {
-          "name": "Topstone 1 (2025) | Gravelbike",
-          "brand": "Cannondale",
-          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
-          "price": 1439,
-          "currency": "EUR"
-        },
-        {
-          "name": "Rove AL (2026) | Gravelbike",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-rove-al-blue",
-          "price": 549,
-          "currency": "EUR"
-        },
-        {
-          "name": "Rove ST MicroShift (2026) | Gravelbike",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-rove-st-microshift-black",
-          "price": 799,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nayta Pro (2026)  | 29 inch MTB Hardtail",
-          "brand": "Raymon",
-          "url": "https://www.bikester.be/products/raymon-nayta-pro-rust-sulfur",
-          "price": 509,
+          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
+          "price": 599,
           "currency": "EUR"
         },
         {
@@ -207,10 +102,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
+          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
-          "price": 599,
+          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
+          "price": 499,
           "currency": "EUR"
         },
         {
@@ -221,24 +116,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
-          "price": 4999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
-          "price": 499,
-          "currency": "EUR"
-        },
-        {
           "name": "Touring Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
           "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
           "currency": "EUR"
         },
         {
@@ -259,7 +147,7 @@
           "name": "Territ Pro (2026) | Gravelbike",
           "brand": "Raymon",
           "url": "https://www.bikester.be/products/r-raymon-territ-pro-palemauve-saltwhite",
-          "price": 1229,
+          "price": 1369,
           "currency": "EUR"
         },
         {
@@ -273,21 +161,21 @@
           "name": "Rove AL (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-al-blue",
-          "price": 549,
+          "price": 609,
           "currency": "EUR"
         },
         {
           "name": "Rove AL/DL (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-aldl-red",
-          "price": 619,
+          "price": 689,
           "currency": "EUR"
         },
         {
           "name": "Rove (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-silver",
-          "price": 799,
+          "price": 889,
           "currency": "EUR"
         },
         {
@@ -301,7 +189,7 @@
           "name": "Topstone 1 (2025) | Gravelbike",
           "brand": "Cannondale",
           "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
-          "price": 1439,
+          "price": 1599,
           "currency": "EUR"
         },
         {
@@ -382,7 +270,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-17T05:09:27.949Z"
+      "scrapedAt": "2026-12-17T12:39:10.322Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +278,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-17T05:09:25.555Z"
+      "scrapedAt": "2026-12-17T12:39:07.288Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +286,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-17T05:10:29.233Z"
+      "scrapedAt": "2026-12-17T12:40:10.916Z"
     }
   ]
 }
