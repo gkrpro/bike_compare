@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:52:50.665Z",
+  "generatedAt": "2026-12-17T05:10:29.243Z",
   "totalItems": 54,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-16T23:51:50.818Z"
+      "scrapedAt": "2026-12-17T05:09:29.474Z"
     },
     {
       "shop": "Bikester",
@@ -291,17 +291,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Topstone 1 (2025) | Gravelbike",
-          "brand": "Cannondale",
-          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
-          "price": 1439,
-          "currency": "EUR"
-        },
-        {
           "name": "Gravix Pro 2 (2027) | Gravelbike",
           "brand": "Serious",
           "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
           "price": 1099,
+          "currency": "EUR"
+        },
+        {
+          "name": "Topstone 1 (2025) | Gravelbike",
+          "brand": "Cannondale",
+          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
+          "price": 1439,
           "currency": "EUR"
         },
         {
@@ -333,6 +333,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Bagagedragermand 30 Trunk RILink 2.0",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
+          "price": 27.99,
+          "currency": "EUR"
+        },
+        {
           "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
@@ -340,10 +347,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragermand 30 Trunk RILink 2.0",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
-          "price": 27.99,
+          "name": "Bordo Granit 6500K/120 SH vouwslot",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
+          "price": 134.99,
           "currency": "EUR"
         },
         {
@@ -361,28 +368,21 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo Granit 6500K/120 SH vouwslot",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
-          "price": 134.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
-          "price": 125.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bagagedragerzak CITY 8+16 RILink",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-16-rilink",
           "price": 83.99,
           "currency": "EUR"
+        },
+        {
+          "name": "Bagagedragermand 20 RILink",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-20-rilink",
+          "price": 25.99,
+          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-16T23:51:48.576Z"
+      "scrapedAt": "2026-12-17T05:09:27.949Z"
     },
     {
       "shop": "Bike24",
@@ -390,7 +390,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-16T23:51:46.934Z"
+      "scrapedAt": "2026-12-17T05:09:25.555Z"
     },
     {
       "shop": "Decathlon",
@@ -398,7 +398,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-16T23:52:50.653Z"
+      "scrapedAt": "2026-12-17T05:10:29.233Z"
     }
   ]
 }
