@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:15:20.204Z",
+  "generatedAt": "2026-12-20T11:50:26.106Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-20T04:14:20.115Z"
+      "scrapedAt": "2026-12-20T11:49:25.989Z"
     },
     {
       "shop": "Bikester",
@@ -130,17 +130,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Rove (2026) | Gravelbike",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-rove-silver",
-          "price": 889,
+          "name": "Topstone 1 (2025) | Gravelbike",
+          "brand": "Cannondale",
+          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
+          "price": 1599,
           "currency": "EUR"
         },
         {
-          "name": "Dew (2026) | Stadsfiets",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-dew-blue",
-          "price": 439,
+          "name": "CPT 1.4 X Step (2025) | Compact E-bike",
+          "brand": "BESV",
+          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
+          "price": 1649,
           "currency": "EUR"
         },
         {
@@ -333,17 +333,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Rove (2026) | Gravelbike",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-rove-silver",
-          "price": 889,
-          "currency": "EUR"
-        },
-        {
           "name": "Topstone 1 (2025) | Gravelbike",
           "brand": "Cannondale",
           "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
           "price": 1599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Rove (2026) | Gravelbike",
+          "brand": "Kona",
+          "url": "https://www.bikester.be/products/kona-rove-silver",
+          "price": 889,
           "currency": "EUR"
         },
         {
@@ -375,6 +375,13 @@
           "currency": "EUR"
         },
         {
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
+          "currency": "EUR"
+        },
+        {
           "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
@@ -386,13 +393,6 @@
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
           "price": 27.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 80.99,
           "currency": "EUR"
         },
         {
@@ -417,21 +417,21 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard FM PRO",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm-pro",
-          "price": 25.99,
-          "currency": "EUR"
-        },
-        {
           "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
           "price": 125.99,
           "currency": "EUR"
+        },
+        {
+          "name": "Bagagedragerzak CITY 8+16 RILink",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-16-rilink",
+          "price": 83.99,
+          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-20T04:14:17.745Z"
+      "scrapedAt": "2026-12-20T11:49:24.340Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-20T04:14:16.509Z"
+      "scrapedAt": "2026-12-20T11:49:22.400Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-20T04:15:20.194Z"
+      "scrapedAt": "2026-12-20T11:50:26.101Z"
     }
   ]
 }
