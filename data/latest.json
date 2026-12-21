@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:45:29.719Z",
+  "generatedAt": "2026-12-21T13:48:05.052Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-21T04:44:30.291Z"
+      "scrapedAt": "2026-12-21T13:47:05.498Z"
     },
     {
       "shop": "Bikester",
@@ -123,17 +123,10 @@
           "currency": "EUR"
         },
         {
-          "name": "MACINA STYLE 730 Diamant | Trekking E-bike",
-          "brand": "KTM",
-          "url": "https://www.bikester.be/products/ktm-macina-style-730-diamant-black-matt-grey-orange",
-          "price": 2669,
-          "currency": "EUR"
-        },
-        {
-          "name": "Topstone 1 (2025) | Gravelbike",
-          "brand": "Cannondale",
-          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
-          "price": 1599,
+          "name": "Rove (2026) | Gravelbike",
+          "brand": "Kona",
+          "url": "https://www.bikester.be/products/kona-rove-silver",
+          "price": 889,
           "currency": "EUR"
         },
         {
@@ -141,6 +134,13 @@
           "brand": "BESV",
           "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
           "price": 1649,
+          "currency": "EUR"
+        },
+        {
+          "name": "Dew (2026) | Stadsfiets",
+          "brand": "Kona",
+          "url": "https://www.bikester.be/products/kona-dew-blue",
+          "price": 439,
           "currency": "EUR"
         },
         {
@@ -172,13 +172,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Reaction Hybrid Pro 800 FE Diamant (2027)  | 27,5/29 inch E-MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-reaction-hybrid-pro-800-fe-diamant-silverdust-n-prism",
-          "price": 3399,
-          "currency": "EUR"
-        },
-        {
           "name": "Kathmandu Hybrid ONE 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one-800-diamant-cedern-chrome",
@@ -190,6 +183,13 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
           "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nuride Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuride-hybrid-pro-800-diamant-deepteal-n-blue",
+          "price": 3199,
           "currency": "EUR"
         },
         {
@@ -291,17 +291,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Attain C:62 SLX (2027) | Racefiets",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-attain-c62-slx-balin-blue",
-          "price": 2499,
-          "currency": "EUR"
-        },
-        {
           "name": "Aim SLX FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-slx-fe-slateblack-n-chrome",
           "price": 799,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nuride Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuride-hybrid-pro-800-diamant-deepteal-n-blue",
+          "price": 3199,
           "currency": "EUR"
         },
         {
@@ -333,17 +333,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Topstone 1 (2025) | Gravelbike",
-          "brand": "Cannondale",
-          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
-          "price": 1599,
-          "currency": "EUR"
-        },
-        {
           "name": "Rove (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-silver",
           "price": 889,
+          "currency": "EUR"
+        },
+        {
+          "name": "Topstone 1 (2025) | Gravelbike",
+          "brand": "Cannondale",
+          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
+          "price": 1599,
           "currency": "EUR"
         },
         {
@@ -389,13 +389,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragermand 30 Trunk RILink 2.0",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
-          "price": 27.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bordo Granit 6500K/120 SH vouwslot",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
@@ -403,10 +396,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard FM",
+          "name": "Bagagedragermand 30 Trunk RILink 2.0",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
-          "price": 24.99,
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
+          "price": 27.99,
           "currency": "EUR"
         },
         {
@@ -429,9 +422,16 @@
           "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-16-rilink",
           "price": 83.99,
           "currency": "EUR"
+        },
+        {
+          "name": "Fietsenstandaard FM",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
+          "price": 24.99,
+          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-21T04:44:28.292Z"
+      "scrapedAt": "2026-12-21T13:47:04.241Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-21T04:44:26.138Z"
+      "scrapedAt": "2026-12-21T13:47:01.374Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-21T04:45:29.712Z"
+      "scrapedAt": "2026-12-21T13:48:05.046Z"
     }
   ]
 }
