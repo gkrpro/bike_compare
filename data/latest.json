@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:13:49.177Z",
+  "generatedAt": "2026-12-22T13:43:11.605Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-22T00:12:52.687Z"
+      "scrapedAt": "2026-12-22T13:42:11.630Z"
     },
     {
       "shop": "Bikester",
@@ -116,6 +116,13 @@
           "currency": "EUR"
         },
         {
+          "name": "MACINA STYLE 740 Diamant | Trekking E-bike",
+          "brand": "KTM",
+          "url": "https://www.bikester.be/products/ktm-macina-style-740-diamant-machine-grey-silver-blue",
+          "price": 2389,
+          "currency": "EUR"
+        },
+        {
           "name": "Rove AL/DL (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-aldl-red",
@@ -130,17 +137,10 @@
           "currency": "EUR"
         },
         {
-          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
-          "price": 1649,
-          "currency": "EUR"
-        },
-        {
-          "name": "Dew (2026) | Stadsfiets",
-          "brand": "Kona",
-          "url": "https://www.bikester.be/products/kona-dew-blue",
-          "price": 439,
+          "name": "Topstone 1 (2025) | Gravelbike",
+          "brand": "Cannondale",
+          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
+          "price": 1599,
           "currency": "EUR"
         },
         {
@@ -172,13 +172,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Kathmandu Hybrid ONE 800 Diamant (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one-800-diamant-cedern-chrome",
-          "price": 3199,
-          "currency": "EUR"
-        },
-        {
           "name": "Touring Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
@@ -190,6 +183,13 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-nuride-hybrid-pro-800-diamant-deepteal-n-blue",
           "price": 3199,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
           "currency": "EUR"
         },
         {
@@ -242,10 +242,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Kathmandu Hybrid ONE 800 Diamant (2027) | Trekking E-bike",
+          "name": "Touring Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one-800-diamant-cedern-chrome",
-          "price": 3199,
+          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
+          "price": 2999,
           "currency": "EUR"
         },
         {
@@ -277,13 +277,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Kathmandu Hybrid ONE 800 Diamant (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-one-800-diamant-cedern-chrome",
-          "price": 3199,
-          "currency": "EUR"
-        },
-        {
           "name": "Touring Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
@@ -291,17 +284,24 @@
           "currency": "EUR"
         },
         {
-          "name": "Aim SLX FE (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-slx-fe-slateblack-n-chrome",
-          "price": 799,
-          "currency": "EUR"
-        },
-        {
           "name": "Nuride Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-nuride-hybrid-pro-800-diamant-deepteal-n-blue",
           "price": 3199,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim Pro (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-pro-grey-n-black",
+          "price": 599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
           "currency": "EUR"
         },
         {
@@ -354,10 +354,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Nuroad C:62 Pro FE (2027) | Gravelbike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuroad-c62-pro-fe-cedern-stone",
-          "price": 2599,
+          "name": "Gravix Pro 1 (2027) | Gravelbike",
+          "brand": "Serious",
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-schwarz-matt",
+          "price": 999,
           "currency": "EUR"
         },
         {
@@ -375,17 +375,17 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 80.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
           "price": 92.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
           "currency": "EUR"
         },
         {
@@ -403,13 +403,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Verlichtingsset PRO 100",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
-          "price": 53.99,
-          "currency": "EUR"
-        },
-        {
           "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
@@ -424,6 +417,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Ixon Space LED accu koplamp zwart",
+          "brand": "Busch + Müller",
+          "url": "https://www.bikester.be/products/busch-muller-ixon-space-led-akku-scheinwerfer-schwarz",
+          "price": 152.99,
+          "currency": "EUR"
+        },
+        {
           "name": "Fietsenstandaard FM",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
@@ -431,7 +431,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-22T00:12:47.586Z"
+      "scrapedAt": "2026-12-22T13:42:10.724Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-22T00:12:45.524Z"
+      "scrapedAt": "2026-12-22T13:42:08.076Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-22T00:13:49.169Z"
+      "scrapedAt": "2026-12-22T13:43:11.597Z"
     }
   ]
 }
