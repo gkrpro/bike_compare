@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:51:55.071Z",
+  "generatedAt": "2026-12-23T05:22:58.006Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-22T22:50:55.728Z"
+      "scrapedAt": "2026-12-23T05:21:58.984Z"
     },
     {
       "shop": "Bikester",
@@ -333,6 +333,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Topstone 1 (2025) | Gravelbike",
+          "brand": "Cannondale",
+          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
+          "price": 1599,
+          "currency": "EUR"
+        },
+        {
           "name": "Rove (2026) | Gravelbike",
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-silver",
@@ -340,10 +347,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Topstone 1 (2025) | Gravelbike",
-          "brand": "Cannondale",
-          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
-          "price": 1599,
+          "name": "Nuroad C:62 Race (2027) | Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-c62-race-jungalinblack",
+          "price": 3499,
           "currency": "EUR"
         },
         {
@@ -354,17 +361,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 1 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-1-schwarz-matt",
-          "price": 999,
-          "currency": "EUR"
-        },
-        {
           "name": "Verlichtingsset PRO 30",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-30",
           "price": 29.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
+          "price": 92.99,
           "currency": "EUR"
         },
         {
@@ -375,10 +382,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
-          "price": 92.99,
+          "name": "Bagagedragermand 30 Trunk RILink 2.0",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
+          "price": 27.99,
           "currency": "EUR"
         },
         {
@@ -396,13 +403,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragermand 30 Trunk RILink 2.0",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
-          "price": 27.99,
-          "currency": "EUR"
-        },
-        {
           "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
@@ -410,10 +410,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragerzak CITY 8+16 RILink",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-16-rilink",
-          "price": 83.99,
+          "name": "Granit CityChain X-Plus 1060 kettingslot",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-granit-citychain-x-plus-1060-kettenschloss-schwarz",
+          "price": 143.99,
           "currency": "EUR"
         },
         {
@@ -424,14 +424,14 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard FM",
+          "name": "Bagagedragerzak CITY 8+16 RILink",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
-          "price": 24.99,
+          "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-16-rilink",
+          "price": 83.99,
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-22T22:50:53.027Z"
+      "scrapedAt": "2026-12-23T05:21:56.288Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-22T22:50:51.596Z"
+      "scrapedAt": "2026-12-23T05:21:54.404Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-22T22:51:55.062Z"
+      "scrapedAt": "2026-12-23T05:22:57.999Z"
     }
   ]
 }
