@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:42:48.685Z",
+  "generatedAt": "2026-12-24T05:28:04.129Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-23T22:41:48.888Z"
+      "scrapedAt": "2026-12-24T05:27:04.451Z"
     },
     {
       "shop": "Bikester",
@@ -382,13 +382,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragermand 30 Trunk RILink 2.0",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
-          "price": 27.99,
-          "currency": "EUR"
-        },
-        {
           "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
@@ -403,10 +396,10 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "name": "Bagagedragermand 30 Trunk RILink 2.0",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
-          "price": 125.99,
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
+          "price": 27.99,
           "currency": "EUR"
         },
         {
@@ -414,6 +407,13 @@
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-granit-citychain-x-plus-1060-kettenschloss-schwarz",
           "price": 143.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
+          "price": 125.99,
           "currency": "EUR"
         },
         {
@@ -431,7 +431,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-23T22:41:47.957Z"
+      "scrapedAt": "2026-12-24T05:27:04.108Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-23T22:41:45.107Z"
+      "scrapedAt": "2026-12-24T05:27:00.766Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-23T22:42:48.675Z"
+      "scrapedAt": "2026-12-24T05:28:04.115Z"
     }
   ]
 }
