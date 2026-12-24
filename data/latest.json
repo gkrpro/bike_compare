@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:28:04.129Z",
+  "generatedAt": "2026-12-24T13:31:07.755Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-24T05:27:04.451Z"
+      "scrapedAt": "2026-12-24T13:30:08.008Z"
     },
     {
       "shop": "Bikester",
@@ -165,17 +165,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Reaction Hybrid SLX 800 Diamant (2027)  | 27,5/29 inch E-MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-reaction-hybrid-slx-800-diamant-artline",
-          "price": 4199,
-          "currency": "EUR"
-        },
-        {
           "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
           "price": 4399,
+          "currency": "EUR"
+        },
+        {
+          "name": "Reaction Hybrid Performance 720 Diamant (2027)  | 27,5/29 inch E-MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-reaction-hybrid-performance-720-diamant-maldiviannblack",
+          "price": 2499,
           "currency": "EUR"
         },
         {
@@ -228,13 +228,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Agree C:62 EX (2027) | Racefiets",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-agree-c62-ex-glaciernblack",
-          "price": 2999,
-          "currency": "EUR"
-        },
-        {
           "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
@@ -249,6 +242,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Nuroad C:62 Race (2027) | Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-c62-race-jungalinblack",
+          "price": 3499,
+          "currency": "EUR"
+        },
+        {
           "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
@@ -260,13 +260,6 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
           "price": 499,
-          "currency": "EUR"
-        },
-        {
-          "name": "Agree C:62 EX (2027) | Racefiets",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-agree-c62-ex-glaciernblack",
-          "price": 2999,
           "currency": "EUR"
         },
         {
@@ -301,6 +294,13 @@
           "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-fe-metallicwhite-n-black",
+          "price": 599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim Pro (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-pro-grey-n-black",
           "price": 599,
           "currency": "EUR"
         },
@@ -431,7 +431,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-24T05:27:04.108Z"
+      "scrapedAt": "2026-12-24T13:30:06.427Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-24T05:27:00.766Z"
+      "scrapedAt": "2026-12-24T13:30:04.193Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-24T05:28:04.115Z"
+      "scrapedAt": "2026-12-24T13:31:07.745Z"
     }
   ]
 }
