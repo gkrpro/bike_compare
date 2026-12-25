@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:12:05.841Z",
+  "generatedAt": "2026-12-25T13:20:59.425Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-25T05:11:06.497Z"
+      "scrapedAt": "2026-12-25T13:20:00.105Z"
     },
     {
       "shop": "Bikester",
@@ -116,10 +116,10 @@
           "currency": "EUR"
         },
         {
-          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
-          "price": 1649,
+          "name": "Topstone 1 (2025) | Gravelbike",
+          "brand": "Cannondale",
+          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
+          "price": 1599,
           "currency": "EUR"
         },
         {
@@ -130,10 +130,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Topstone 1 (2025) | Gravelbike",
-          "brand": "Cannondale",
-          "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
-          "price": 1599,
+          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
+          "brand": "BESV",
+          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
+          "price": 1649,
           "currency": "EUR"
         },
         {
@@ -291,17 +291,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-one-fe-metallicwhite-n-black",
-          "price": 599,
-          "currency": "EUR"
-        },
-        {
           "name": "Aim Pro (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-pro-grey-n-black",
           "price": 599,
+          "currency": "EUR"
+        },
+        {
+          "name": "Nuroad C:62 Pro FE (2027) | Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-c62-pro-fe-cedern-stone",
+          "price": 2599,
           "currency": "EUR"
         },
         {
@@ -431,7 +431,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-25T05:11:04.126Z"
+      "scrapedAt": "2026-12-25T13:19:58.084Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-25T05:11:02.307Z"
+      "scrapedAt": "2026-12-25T13:19:55.811Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-25T05:12:05.835Z"
+      "scrapedAt": "2026-12-25T13:20:59.416Z"
     }
   ]
 }
