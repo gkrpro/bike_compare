@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:09:54.779Z",
+  "generatedAt": "2026-12-26T12:40:59.535Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-26T05:08:54.639Z"
+      "scrapedAt": "2026-12-26T12:39:59.479Z"
     },
     {
       "shop": "Bikester",
@@ -172,13 +172,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Reaction Hybrid Performance 720 Diamant (2027)  | 27,5/29 inch E-MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-reaction-hybrid-performance-720-diamant-maldiviannblack",
-          "price": 2499,
-          "currency": "EUR"
-        },
-        {
           "name": "Nuride Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-nuride-hybrid-pro-800-diamant-deepteal-n-blue",
@@ -190,6 +183,13 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-diamant-metallicumbranblack",
           "price": 2999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "price": 4999,
           "currency": "EUR"
         },
         {
@@ -354,10 +354,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Gravix Pro 2 (2027) | Gravelbike",
-          "brand": "Serious",
-          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
-          "price": 1049,
+          "name": "Nuroad C:62 Pro FE (2027) | Gravelbike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-nuroad-c62-pro-fe-cedern-stone",
+          "price": 2599,
           "currency": "EUR"
         },
         {
@@ -375,13 +375,6 @@
           "currency": "EUR"
         },
         {
-          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
-          "price": 80.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bordo Granit 6500K/120 SH vouwslot",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
@@ -396,10 +389,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Bagagedragermand 30 Trunk RILink 2.0",
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
           "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
-          "price": 27.99,
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
           "currency": "EUR"
         },
         {
@@ -410,17 +403,17 @@
           "currency": "EUR"
         },
         {
+          "name": "Bagagedragermand 30 Trunk RILink 2.0",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
+          "price": 27.99,
+          "currency": "EUR"
+        },
+        {
           "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
           "price": 125.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Bagagedragerzak CITY 8+16 RILink",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-16-rilink",
-          "price": 83.99,
           "currency": "EUR"
         },
         {
@@ -429,9 +422,16 @@
           "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
           "price": 24.99,
           "currency": "EUR"
+        },
+        {
+          "name": "Aura 45/Nugget II USB verlichtingsset",
+          "brand": "SIGMA",
+          "url": "https://www.bikester.be/products/sigma-aura-45-nugget-ii-usb-beleuchtungsset",
+          "price": 31.99,
+          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-26T05:08:54.250Z"
+      "scrapedAt": "2026-12-26T12:39:58.315Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-26T05:08:51.121Z"
+      "scrapedAt": "2026-12-26T12:39:56.164Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-26T05:09:54.770Z"
+      "scrapedAt": "2026-12-26T12:40:59.528Z"
     }
   ]
 }
