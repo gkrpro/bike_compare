@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:26:36.950Z",
+  "generatedAt": "2026-12-28T15:04:32.668Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-28T05:25:37.511Z"
+      "scrapedAt": "2026-12-28T15:03:33.031Z"
     },
     {
       "shop": "Bikester",
@@ -214,6 +214,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
+          "price": 599,
+          "currency": "EUR"
+        },
+        {
           "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
@@ -225,13 +232,6 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
           "price": 2999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
-          "price": 599,
           "currency": "EUR"
         },
         {
@@ -249,6 +249,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
+          "price": 599,
+          "currency": "EUR"
+        },
+        {
           "name": "Aim ONE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
@@ -260,13 +267,6 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
           "price": 2999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
-          "price": 599,
           "currency": "EUR"
         },
         {
@@ -431,7 +431,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-28T05:25:35.397Z"
+      "scrapedAt": "2026-12-28T15:03:31.555Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-28T05:25:33.292Z"
+      "scrapedAt": "2026-12-28T15:03:29.007Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-28T05:26:36.941Z"
+      "scrapedAt": "2026-12-28T15:04:32.662Z"
     }
   ]
 }
