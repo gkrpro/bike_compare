@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:37:53.154Z",
+  "generatedAt": "2026-12-29T14:45:26.098Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-29T01:36:53.265Z"
+      "scrapedAt": "2026-12-29T14:44:26.762Z"
     },
     {
       "shop": "Bikester",
@@ -172,10 +172,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Nuride Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
+          "name": "Stereo Hybrid ONE44 Pro 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuride-hybrid-pro-800-diamant-deepteal-n-blue",
-          "price": 3199,
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-pro-800-coal-n-black",
+          "price": 3899,
           "currency": "EUR"
         },
         {
@@ -186,10 +186,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 Pro 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "name": "Nuride Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-pro-800-coal-n-black",
-          "price": 3899,
+          "url": "https://www.bikester.be/products/cube-nuride-hybrid-pro-800-diamant-deepteal-n-blue",
+          "price": 3199,
           "currency": "EUR"
         },
         {
@@ -242,10 +242,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Nuroad C:62 Race (2027) | Gravelbike",
+          "name": "Stereo Hybrid ONE44 Pro 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuroad-c62-race-jungalinblack",
-          "price": 3499,
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-pro-800-coal-n-black",
+          "price": 3899,
           "currency": "EUR"
         },
         {
@@ -277,17 +277,17 @@
           "currency": "EUR"
         },
         {
+          "name": "Stereo Hybrid ONE44 Pro 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-pro-800-coal-n-black",
+          "price": 3899,
+          "currency": "EUR"
+        },
+        {
           "name": "Nuroad C:62 Race (2027) | Gravelbike",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-nuroad-c62-race-jungalinblack",
           "price": 3499,
-          "currency": "EUR"
-        },
-        {
-          "name": "Nuride Hybrid Pro 800 Diamant (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuride-hybrid-pro-800-diamant-deepteal-n-blue",
-          "price": 3199,
           "currency": "EUR"
         },
         {
@@ -368,24 +368,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
-          "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
-          "price": 92.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Rivo met Zwift tandwiel en Click roltrainer",
-          "brand": "Elite",
-          "url": "https://www.bikester.be/products/elite-rivo-w-zwift-cog-und-click-rollentrainer",
-          "price": 419,
-          "currency": "EUR"
-        },
-        {
           "name": "Ixon Space LED accu koplamp zwart",
           "brand": "Busch + Müller",
           "url": "https://www.bikester.be/products/busch-muller-ixon-space-led-akku-scheinwerfer-schwarz",
           "price": 152.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bordo 6000K/90 vouwslot + houder SH",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-6000k-90-sh-faltschloss-schwarz",
+          "price": 80.99,
           "currency": "EUR"
         },
         {
@@ -410,10 +403,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Bordo 6000K/90 vouwslot + houder SH",
+          "name": "Bordo Granit 6500K/120 SH vouwslot",
           "brand": "ABUS",
-          "url": "https://www.bikester.be/products/abus-bordo-6000k-90-sh-faltschloss-schwarz",
-          "price": 80.99,
+          "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
+          "price": 134.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "Bordo Big 6000K/120 Vouwslot + Houder SH",
+          "brand": "ABUS",
+          "url": "https://www.bikester.be/products/abus-bordo-6000k-120-sh-faltschloss-schwarz",
+          "price": 92.99,
           "currency": "EUR"
         },
         {
@@ -431,7 +431,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-29T01:36:51.425Z"
+      "scrapedAt": "2026-12-29T14:44:24.395Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-29T01:36:49.527Z"
+      "scrapedAt": "2026-12-29T14:44:22.638Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-29T01:37:53.142Z"
+      "scrapedAt": "2026-12-29T14:45:26.088Z"
     }
   ]
 }
