@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:35:51.514Z",
+  "generatedAt": "2026-12-30T13:53:43.036Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-30T05:34:51.899Z"
+      "scrapedAt": "2026-12-30T13:52:43.625Z"
     },
     {
       "shop": "Bikester",
@@ -284,10 +284,10 @@
           "currency": "EUR"
         },
         {
-          "name": "Nuroad C:62 Race (2027) | Gravelbike",
+          "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-nuroad-c62-race-jungalinblack",
-          "price": 3499,
+          "url": "https://www.bikester.be/products/cube-aim-one-fe-metallicwhite-n-black",
+          "price": 599,
           "currency": "EUR"
         },
         {
@@ -431,7 +431,7 @@
           "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-30T05:34:50.197Z"
+      "scrapedAt": "2026-12-30T13:52:43.101Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-30T05:34:47.845Z"
+      "scrapedAt": "2026-12-30T13:52:39.439Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-30T05:35:51.504Z"
+      "scrapedAt": "2026-12-30T13:53:43.022Z"
     }
   ]
 }
