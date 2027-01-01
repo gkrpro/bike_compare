@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:18:29.719Z",
+  "generatedAt": "2027-01-01T05:57:18.709Z",
   "totalItems": 61,
   "shops": [
     {
@@ -80,7 +80,7 @@
           "url": "https://www.cycloviastore.com/shop/wilier-filante-slr-copie-1/"
         }
       ],
-      "scrapedAt": "2026-12-31T23:17:29.557Z"
+      "scrapedAt": "2027-01-01T05:56:18.617Z"
     },
     {
       "shop": "Bikester",
@@ -116,13 +116,6 @@
           "currency": "EUR"
         },
         {
-          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
-          "brand": "BESV",
-          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
-          "price": 1649,
-          "currency": "EUR"
-        },
-        {
           "name": "Topstone 1 (2025) | Gravelbike",
           "brand": "Cannondale",
           "url": "https://www.bikester.be/products/cannondale-700-u-topstone-1-obsidian",
@@ -134,6 +127,13 @@
           "brand": "Kona",
           "url": "https://www.bikester.be/products/kona-rove-aldl-red",
           "price": 689,
+          "currency": "EUR"
+        },
+        {
+          "name": "CPT 1.4 X Step (2025) | Compact E-Bike",
+          "brand": "BESV",
+          "url": "https://www.bikester.be/products/besv-cpt-1-4-x-step-met-gold-gls-2025",
+          "price": 1649,
           "currency": "EUR"
         },
         {
@@ -165,13 +165,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
-          "price": 4399,
-          "currency": "EUR"
-        },
-        {
           "name": "Stereo Hybrid ONE44 Pro 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-pro-800-coal-n-black",
@@ -179,10 +172,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "name": "Kathmandu Hybrid SLT 800 Easy Entry (2027) | Trekking E-bike",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
+          "url": "https://www.bikester.be/products/cube-kathmandu-hybrid-slt-800-easy-entry-mysticgraphitenreflex",
           "price": 4999,
+          "currency": "EUR"
+        },
+        {
+          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
+          "price": 4399,
           "currency": "EUR"
         },
         {
@@ -214,6 +214,13 @@
           "currency": "EUR"
         },
         {
+          "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
+          "price": 2999,
+          "currency": "EUR"
+        },
+        {
           "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
@@ -225,20 +232,6 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
           "price": 499,
-          "currency": "EUR"
-        },
-        {
-          "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
-          "price": 2999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
-          "price": 4399,
           "currency": "EUR"
         },
         {
@@ -249,6 +242,20 @@
           "currency": "EUR"
         },
         {
+          "name": "Gravix Pro 2 (2027) | Gravelbike",
+          "brand": "Serious",
+          "url": "https://www.bikester.be/products/serious-bikes-gravix-pro-2-schwarz-matt",
+          "price": 1049,
+          "currency": "EUR"
+        },
+        {
+          "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
+          "price": 2999,
+          "currency": "EUR"
+        },
+        {
           "name": "Aim ONE FE (2027)  | 27,5/29 inch MTB Hardtail",
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-fe-mole-n-prism",
@@ -260,20 +267,6 @@
           "brand": "Cube",
           "url": "https://www.bikester.be/products/cube-aim-one-molenprism",
           "price": 499,
-          "currency": "EUR"
-        },
-        {
-          "name": "Touring Hybrid Pro 800 Easy Entry (2027) | Trekking E-bike",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-touring-hybrid-pro-800-easy-entry-metallicumbranblack",
-          "price": 2999,
-          "currency": "EUR"
-        },
-        {
-          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
-          "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
-          "price": 4399,
           "currency": "EUR"
         },
         {
@@ -298,10 +291,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Stereo Hybrid ONE44 HPC SLX 800 (2027)  | 27,5/29 inch E-MTB Fully",
+          "name": "Stereo Hybrid ONE44 HPC Race 800 (2027)  | 27,5/29 inch E-MTB Fully",
           "brand": "Cube",
-          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-slx-800-blackline",
-          "price": 4999,
+          "url": "https://www.bikester.be/products/cube-stereo-hybrid-one44-hpc-race-800-coal-n-green",
+          "price": 4399,
+          "currency": "EUR"
+        },
+        {
+          "name": "Aim Pro (2027)  | 27,5/29 inch MTB Hardtail",
+          "brand": "Cube",
+          "url": "https://www.bikester.be/products/cube-aim-pro-grey-n-black",
+          "price": 599,
           "currency": "EUR"
         },
         {
@@ -368,17 +368,17 @@
           "currency": "EUR"
         },
         {
+          "name": "Rivo met Zwift tandwiel en Click roltrainer",
+          "brand": "Elite",
+          "url": "https://www.bikester.be/products/elite-rivo-w-zwift-cog-und-click-rollentrainer",
+          "price": 419,
+          "currency": "EUR"
+        },
+        {
           "name": "Bordo Granit 6500K/120 SH vouwslot",
           "brand": "ABUS",
           "url": "https://www.bikester.be/products/abus-bordo-granit-6500k-120-sh-faltschloss-schwarz",
           "price": 134.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "Ixon Space LED accu koplamp zwart",
-          "brand": "Busch + Müller",
-          "url": "https://www.bikester.be/products/busch-muller-ixon-space-led-akku-scheinwerfer-schwarz",
-          "price": 152.99,
           "currency": "EUR"
         },
         {
@@ -389,20 +389,6 @@
           "currency": "EUR"
         },
         {
-          "name": "Fietsenstandaard FM",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
-          "price": 24.99,
-          "currency": "EUR"
-        },
-        {
-          "name": "E-Bike voorlicht PRO-E 200 High Beam X-Connect zwart",
-          "brand": "ACID",
-          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-200-high-beam-x-connect-black",
-          "price": 125.99,
-          "currency": "EUR"
-        },
-        {
           "name": "Bagagedragermand 30 Trunk RILink 2.0",
           "brand": "ACID",
           "url": "https://www.bikester.be/products/acid-gepacktragerkorb-30-trunk-rilink-2-0",
@@ -410,17 +396,17 @@
           "currency": "EUR"
         },
         {
-          "name": "Aura Micro Set USB verlichtingsset",
-          "brand": "SIGMA",
-          "url": "https://www.bikester.be/products/sigma-aura-micro-set-usb-beleuchtungsset",
-          "price": 23.99,
+          "name": "Fietsenstandaard FM",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-fahrradstander-fm",
+          "price": 24.99,
           "currency": "EUR"
         },
         {
-          "name": "Aura 45/Nugget II USB verlichtingsset",
-          "brand": "SIGMA",
-          "url": "https://www.bikester.be/products/sigma-aura-45-nugget-ii-usb-beleuchtungsset",
-          "price": 31.99,
+          "name": "Ixon Space LED accu koplamp zwart",
+          "brand": "Busch + Müller",
+          "url": "https://www.bikester.be/products/busch-muller-ixon-space-led-akku-scheinwerfer-schwarz",
+          "price": 152.99,
           "currency": "EUR"
         },
         {
@@ -429,9 +415,23 @@
           "url": "https://www.bikester.be/products/acid-beleuchtungsset-pro-100",
           "price": 53.99,
           "currency": "EUR"
+        },
+        {
+          "name": "Bagagedragerzak CITY 8+16 RILink",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-gepacktragertasche-city-8-16-rilink",
+          "price": 83.99,
+          "currency": "EUR"
+        },
+        {
+          "name": "E-Bike voorlicht PRO-E 150 X-Connect zwart",
+          "brand": "ACID",
+          "url": "https://www.bikester.be/products/acid-e-bike-frontlicht-pro-e-150-x-connect-black",
+          "price": 80.99,
+          "currency": "EUR"
         }
       ],
-      "scrapedAt": "2026-12-31T23:17:27.816Z"
+      "scrapedAt": "2027-01-01T05:56:16.823Z"
     },
     {
       "shop": "Bike24",
@@ -439,7 +439,7 @@
       "ok": false,
       "items": [],
       "error": "blocked (status 403, title \"Access Denied\")",
-      "scrapedAt": "2026-12-31T23:17:26.132Z"
+      "scrapedAt": "2027-01-01T05:56:14.947Z"
     },
     {
       "shop": "Decathlon",
@@ -447,7 +447,7 @@
       "ok": false,
       "items": [],
       "error": "page.waitForSelector: Timeout 20000ms exceeded.",
-      "scrapedAt": "2026-12-31T23:18:29.711Z"
+      "scrapedAt": "2027-01-01T05:57:18.701Z"
     }
   ]
 }
